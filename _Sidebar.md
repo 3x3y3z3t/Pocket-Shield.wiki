@@ -1,1 +1,3 @@
-- [Home](https://steamcommunity.com/sharedfiles/filedetails/?id=2656470280)
+- [Home](Home.md)
+## User Config & Chat Command
+- [Server side config](User-Config-Server.md)
